@@ -252,6 +252,8 @@ A curated list for some recommendatory online tools and resources.
 
 [Regex=>NFA](https://cyberzhg.github.io/toolbox/regex2nfa) Online Regular Language to NFA/DFA Convertor.
 
+[Mockaddress](https://mockaddress.com/en/) - Realistic address generator supporting USA (tax-free states), Hong Kong, Taiwan, Japan etc. Ideal for Apple ID and AI services registration. Open source.
+
 *[Back to Top](#c)
 
 
